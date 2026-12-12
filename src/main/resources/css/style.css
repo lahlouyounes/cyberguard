@@ -1,0 +1,12 @@
+.root { -fx-font-size: 13px; -fx-base: #eef2f6; }
+.fond { -fx-background-color: #12345a; }
+.carte { -fx-background-color: white; -fx-background-radius: 10; -fx-padding: 22; -fx-border-color: #d5dde5; -fx-border-radius: 10; }
+.page { -fx-padding: 20; -fx-background-color: #f7f9fb; }
+.menu { -fx-background-color: #12345a; -fx-padding: 16; }
+.menu .label { -fx-text-fill: white; }
+.logo { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #12345a; }
+.logo-menu { -fx-font-size: 20px; -fx-font-weight: bold; -fx-padding: 0 0 14 0; }
+.titre { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #12345a; }
+.chiffre { -fx-font-size: 34px; -fx-font-weight: bold; -fx-text-fill: #176b87; }
+.principal { -fx-background-color: #176b87; -fx-text-fill: white; }
+.erreur { -fx-text-fill: #b3261e; }

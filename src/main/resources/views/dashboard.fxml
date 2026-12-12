@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cyberguard.controllers.DashboardController" spacing="16" styleClass="page">
+  <Label text="Tableau de bord" styleClass="titre"/>
+  <FlowPane hgap="14" vgap="14">
+    <VBox spacing="6" prefWidth="170" styleClass="carte"><Label text="Total"/><Label fx:id="total" text="0" styleClass="chiffre"/></VBox>
+    <VBox spacing="6" prefWidth="170" styleClass="carte"><Label text="Ouverts"/><Label fx:id="ouverts" text="0" styleClass="chiffre"/></VBox>
+    <VBox spacing="6" prefWidth="170" styleClass="carte"><Label text="En cours"/><Label fx:id="enCours" text="0" styleClass="chiffre"/></VBox>
+    <VBox spacing="6" prefWidth="170" styleClass="carte"><Label text="Résolus"/><Label fx:id="resolus" text="0" styleClass="chiffre"/></VBox>
+  </FlowPane>
+</VBox>

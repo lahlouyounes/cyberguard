@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:id="racine" fx:controller="com.cyberguard.controllers.MainController">
+  <left>
+    <VBox spacing="8" prefWidth="190" styleClass="menu">
+      <Label text="CyberGuard" styleClass="logo-menu"/>
+      <Button fx:id="btnTableauBord" text="Tableau de bord" onAction="#ouvrirTableauBord" maxWidth="Infinity"/>
+      <Button fx:id="btnIncidents" text="Incidents" onAction="#ouvrirIncidents" maxWidth="Infinity"/>
+      <Button fx:id="btnTraitement" text="Mes interventions" onAction="#ouvrirTraitement" maxWidth="Infinity"/>
+      <Button fx:id="btnRapports" text="Rapports" onAction="#ouvrirRapports" maxWidth="Infinity"/>
+      <Region VBox.vgrow="ALWAYS"/>
+      <Label fx:id="profil"/>
+      <Button text="Se déconnecter" onAction="#seDeconnecter" maxWidth="Infinity"/>
+    </VBox>
+  </left>
+</BorderPane>

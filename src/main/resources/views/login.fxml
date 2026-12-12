@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cyberguard.controllers.LoginController" alignment="CENTER" spacing="12" styleClass="fond">
+  <VBox maxWidth="360" maxHeight="-Infinity" spacing="10" styleClass="carte">
+    <Label text="CYBERGUARD" styleClass="logo"/>
+    <Label text="Gestion des incidents informatiques"/>
+    <TextField fx:id="email" promptText="Email"/>
+    <PasswordField fx:id="motDePasse" promptText="Mot de passe" onAction="#seConnecter"/>
+    <Button text="Se connecter" onAction="#seConnecter" defaultButton="true" maxWidth="Infinity" styleClass="principal"/>
+    <Label fx:id="message" styleClass="erreur" wrapText="true"/>
+  </VBox>
+</VBox>

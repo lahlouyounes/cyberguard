@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cyberguard.controllers.IncidentController" spacing="12" styleClass="page">
+  <Label text="Liste des incidents" styleClass="titre"/>
+  <HBox spacing="8">
+    <Button text="Nouvel incident" onAction="#nouveau" styleClass="principal"/>
+    <Button fx:id="btnModifier" text="Modifier" onAction="#modifier"/>
+    <Button fx:id="btnAssigner" text="Assigner" onAction="#assigner"/>
+    <Button fx:id="btnSupprimer" text="Supprimer" onAction="#supprimer"/>
+    <Button text="Actualiser" onAction="#actualiser"/>
+  </HBox>
+  <TableView fx:id="table" VBox.vgrow="ALWAYS"/>
+  <Label fx:id="details" wrapText="true" minHeight="48"/>
+</VBox>

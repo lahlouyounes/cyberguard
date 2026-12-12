@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cyberguard.controllers.TraitementController" spacing="10" styleClass="page">
+  <Label text="Mes interventions" styleClass="titre"/>
+  <TableView fx:id="table" VBox.vgrow="ALWAYS"/>
+  <Label fx:id="details" wrapText="true" minHeight="40"/>
+  <Label text="Solution appliquée"/>
+  <TextArea fx:id="solution" prefRowCount="3" wrapText="true"/>
+  <HBox spacing="8">
+    <Button fx:id="btnPrendre" text="Prendre en charge" onAction="#prendreEnCharge"/>
+    <Button fx:id="btnResoudre" text="Marquer résolu" onAction="#marquerResolu" styleClass="principal"/>
+    <Button text="Actualiser" onAction="#actualiser"/>
+  </HBox>
+</VBox>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cyberguard.controllers.IncidentFormController" spacing="8" prefWidth="460" styleClass="page">
+  <Label text="Titre"/>
+  <TextField fx:id="titre"/>
+  <Label text="Description"/>
+  <TextArea fx:id="description" prefRowCount="5" wrapText="true"/>
+  <Label text="Priorité"/>
+  <ComboBox fx:id="priorite" maxWidth="Infinity"/>
+  <VBox fx:id="zoneSuivi" spacing="8">
+    <Label text="Statut"/>
+    <ComboBox fx:id="statut" maxWidth="Infinity"/>
+    <Label text="Solution"/>
+    <TextArea fx:id="solution" prefRowCount="3" wrapText="true"/>
+  </VBox>
+  <HBox spacing="8" alignment="CENTER_RIGHT">
+    <Button text="Annuler" onAction="#annuler" cancelButton="true"/>
+    <Button text="Enregistrer" onAction="#enregistrer" styleClass="principal"/>
+  </HBox>
+</VBox>
